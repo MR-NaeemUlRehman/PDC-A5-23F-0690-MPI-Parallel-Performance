@@ -1,6 +1,6 @@
 # PDC-A4-23F-0690 — Message-Passing & Parallel Performance Analyzer
 
-**Course:** Parallel & Distributed Computing — Assignment 4 (Chapter 6)
+**Course:** Parallel & Distributed Computing — Assignment 5 (Chapter 6)
 **Roll No:** 23F-0690
 **Chosen workload (Q3):** Option 3 — Monte-Carlo estimation of π with *n* samples.
 The serial version (T_S) is vectorised NumPy with no process pool. The parallel version uses `multiprocessing.Pool` with *p* workers, each with an independent RNG stream; the per-worker hit counts are reduced in the parent process.
