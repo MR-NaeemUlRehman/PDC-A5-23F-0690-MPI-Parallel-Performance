@@ -1,0 +1,95 @@
+serial   n=  1000000 p=1 run=1 0.037s
+serial   n=  1000000 p=1 run=2 0.031s
+serial   n=  1000000 p=1 run=3 0.025s
+serial   n=  1000000 p=1 run=4 0.024s
+serial   n=  1000000 p=1 run=5 0.025s
+parallel n=  1000000 p=1 run=1 0.046s
+parallel n=  1000000 p=1 run=2 0.036s
+parallel n=  1000000 p=1 run=3 0.040s
+parallel n=  1000000 p=1 run=4 0.038s
+parallel n=  1000000 p=1 run=5 0.037s
+parallel n=  1000000 p=2 run=1 0.045s
+parallel n=  1000000 p=2 run=2 0.040s
+parallel n=  1000000 p=2 run=3 0.044s
+parallel n=  1000000 p=2 run=4 0.039s
+parallel n=  1000000 p=2 run=5 0.042s
+parallel n=  1000000 p=4 run=1 0.057s
+parallel n=  1000000 p=4 run=2 0.056s
+parallel n=  1000000 p=4 run=3 0.054s
+parallel n=  1000000 p=4 run=4 0.056s
+parallel n=  1000000 p=4 run=5 0.055s
+parallel n=  1000000 p=8 run=1 0.075s
+parallel n=  1000000 p=8 run=2 0.075s
+parallel n=  1000000 p=8 run=3 0.084s
+parallel n=  1000000 p=8 run=4 0.096s
+parallel n=  1000000 p=8 run=5 0.077s
+serial   n= 10000000 p=1 run=1 0.248s
+serial   n= 10000000 p=1 run=2 0.229s
+serial   n= 10000000 p=1 run=3 0.228s
+serial   n= 10000000 p=1 run=4 0.245s
+serial   n= 10000000 p=1 run=5 0.233s
+parallel n= 10000000 p=1 run=1 0.250s
+parallel n= 10000000 p=1 run=2 0.245s
+parallel n= 10000000 p=1 run=3 0.247s
+parallel n= 10000000 p=1 run=4 0.258s
+parallel n= 10000000 p=1 run=5 0.253s
+parallel n= 10000000 p=2 run=1 0.220s
+parallel n= 10000000 p=2 run=2 0.204s
+parallel n= 10000000 p=2 run=3 0.281s
+parallel n= 10000000 p=2 run=4 0.210s
+parallel n= 10000000 p=2 run=5 0.215s
+parallel n= 10000000 p=4 run=1 0.215s
+parallel n= 10000000 p=4 run=2 0.224s
+parallel n= 10000000 p=4 run=3 0.239s
+parallel n= 10000000 p=4 run=4 0.228s
+parallel n= 10000000 p=4 run=5 0.211s
+parallel n= 10000000 p=8 run=1 0.252s
+parallel n= 10000000 p=8 run=2 0.300s
+parallel n= 10000000 p=8 run=3 0.253s
+parallel n= 10000000 p=8 run=4 0.254s
+parallel n= 10000000 p=8 run=5 0.252s
+serial   n=100000000 p=1 run=1 2.675s
+serial   n=100000000 p=1 run=2 3.039s
+serial   n=100000000 p=1 run=3 2.395s
+serial   n=100000000 p=1 run=4 2.344s
+serial   n=100000000 p=1 run=5 2.320s
+parallel n=100000000 p=1 run=1 2.391s
+parallel n=100000000 p=1 run=2 2.837s
+parallel n=100000000 p=1 run=3 2.957s
+parallel n=100000000 p=1 run=4 2.394s
+parallel n=100000000 p=1 run=5 2.367s
+parallel n=100000000 p=2 run=1 1.811s
+parallel n=100000000 p=2 run=2 1.913s
+parallel n=100000000 p=2 run=3 1.991s
+parallel n=100000000 p=2 run=4 2.829s
+parallel n=100000000 p=2 run=5 2.673s
+parallel n=100000000 p=4 run=1 1.885s
+parallel n=100000000 p=4 run=2 1.866s
+parallel n=100000000 p=4 run=3 1.839s
+parallel n=100000000 p=4 run=4 1.808s
+parallel n=100000000 p=4 run=5 1.942s
+parallel n=100000000 p=8 run=1 2.775s
+parallel n=100000000 p=8 run=2 3.083s
+parallel n=100000000 p=8 run=3 2.322s
+parallel n=100000000 p=8 run=4 1.872s
+parallel n=100000000 p=8 run=5 1.938s
+          n  p    T_S(s)    T_P(s)  Speedup     Eff   Cost(s)    T_o(s)        f
+--------------------------------------------------------------------------------
+    1000000  1    0.0250    0.0383    0.652   0.652    0.0383    0.0133      n/a
+    1000000  2    0.0250    0.0417    0.599   0.300    0.0834    0.0584   2.3383
+    1000000  4    0.0250    0.0557    0.449   0.112    0.2226    0.1976   2.6354
+    1000000  8    0.0250    0.0766    0.327   0.041    0.6124    0.5874   3.3575
+   10000000  1    0.2331    0.2504    0.931   0.931    0.2504    0.0173      n/a
+   10000000  2    0.2331    0.2147    1.085   0.543    0.4295    0.1964   0.8426
+   10000000  4    0.2331    0.2241    1.040   0.260    0.8962    0.6631   0.9483
+   10000000  8    0.2331    0.2531    0.921   0.115    2.0251    1.7920   1.0983
+  100000000  1    2.3951    2.3940    1.000   1.000    2.3940   -0.0010      n/a
+  100000000  2    2.3951    1.9911    1.203   0.601    3.9823    1.5872   0.6627
+  100000000  4    2.3951    1.8664    1.283   0.321    7.4655    5.0704   0.7057
+  100000000  8    2.3951    2.3223    1.031   0.129   18.5786   16.1835   0.9653
+
+Bonus - estimated n needed for E >= 0.6 (overhead model T_o = a_p + b_p*n):
+  p= 2: n >= 82,241,933
+  p= 4: not attainable (overhead grows at least as fast as useful work on this machine)
+  p= 8: not attainable (overhead grows at least as fast as useful work on this machine)
+Saved 5 figures to figures/
