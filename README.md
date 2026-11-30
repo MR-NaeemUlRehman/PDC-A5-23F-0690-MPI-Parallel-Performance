@@ -1,4 +1,4 @@
-# PDC-A4-23F-0690 — Message-Passing & Parallel Performance Analyzer
+# PDC-A5-23F-0690 — Message-Passing & Parallel Performance Analyzer
 
 **Course:** Parallel & Distributed Computing — Assignment 5 (Chapter 6)
 **Roll No:** 23F-0690
